@@ -16,8 +16,8 @@
 
 - 论文：**Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems**
 - 当前状态：精读中
-- 当前进度：已完成 Section 1–2
-- 估算进度：约 18%
+- 当前进度：已完成 Section 1–4
+- 估算进度：约 30%
 - 目录：[papers/001-dive-into-claude-code](./papers/001-dive-into-claude-code/)
 
 ## 学习原则
